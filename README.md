@@ -1,101 +1,107 @@
-Hi my name is Aman and I am a self taught programmer from the city of Chandigarh, India. 
-My projects are up-to-date. All projects I do will be done using latest technologies and frameworks.
+# 👋 Hi, I'm Aman Yadav
 
-<br/>
-<h2> 👋 Hi, I’m Aman</h2>
+### Senior Flutter Developer | Mobile Application Engineer | Android & iOS
 
-Hi, I’m Aman, a self-taught programmer from Chandigarh, India. I am currently focused on mobile application development, with a passion for cybersecurity and networking. I love to challenge myself by learning new technologies and programming languages and introduce flexibility in my skillset. I am a diligent worker with a penchant for delivering quality work which is visible in everything I do. <br>
-I would love to collaborate on projects from which I can learn something new and gain more experience. I'm always looking to learning new things and making friends along the way. I started gaining knowledge from a young age, which makes me even more open to channelising my thoughts and ideas, into more structured forms. <br>
+I'm a Flutter Developer based in Gurugram, India, with 3.5+ years of experience building scalable, high-performance mobile applications for Android and iOS.
 
-- 🧠 I’m currently learning: Flutter
-- 🤝 I’m looking to collaborate on: Android Projects
-- 💪 I would love to talk about: GoLang, React, Nodejs, ExpressJS or MongoDB, Networking, System Structures, Ethical Hacking. I'm enthusiastic about these topics!
+I specialize in **Flutter, Dart, BLoC, Clean Architecture, Firebase, REST APIs, and CI/CD**. I enjoy turning complex business requirements into reliable, user-friendly mobile experiences.
 
-### Learned from
-<img src="https://img.shields.io/badge/Udemy-A435F0?style=for-the-badge&logo=Udemy&logoColor=white"> <img src="https://img.shields.io/badge/Youtube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white"> <img src="https://img.shields.io/badge/google-4285F4?style=for-the-badge&logo=google&logoColor=white"> <img src="https://img.shields.io/badge/freecodecamp-27273D?style=for-the-badge&logo=freecodecamp&logoColor=white"> <img src="https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=Coursera&logoColor=white">
-<br>
+Throughout my journey, I've contributed to multiple production applications, including products with **100K+ downloads**, real-time communication, payment integrations, and business-critical workflows.
 
-## 💪 Skillset
+I'm passionate about writing maintainable code, improving application performance, exploring modern engineering practices, and leveraging AI-powered development tools to build software more efficiently.
 
-<b> All technologies I know and use in development </b> <br><br>
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"> <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"> <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"> <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"> <img 
+- 🔭 Currently working on: Production-grade Flutter applications and scalable mobile architectures.
+- 💻 Core expertise: Flutter, Dart, BLoC, Clean Architecture, Android & iOS.
+- ⚡ Interested in: AI-assisted software engineering, system design, backend development, and scalable products.
+- 🌱 Currently exploring: AI-powered development workflows and full-stack product engineering.
+- 🤝 Open to: Collaborations, interesting product ideas, and knowledge sharing.
+- 📍 Location: Gurugram, India.
 
-## 🖥️ What I use
+---
 
-### Tech Stack I like to use
-<img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"> <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB"> <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"> <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white">
+## 🛠️ Technical Skills
 
-Alternatively
+### Mobile Application Development
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/HTML-239120?style=for-the-badge&logo=html5&logoColor=white"> <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"> <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"> <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB">
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-### All softwares and resources I use while programming
-<img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white"> <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"> 
-<img src="https://img.shields.io/badge/Google%20Chrome-4285F4?style=for-the-badge&logo=GoogleChrome&logoColor=white"> <img src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=Firefox-Browser&logoColor=white"> <img src="https://img.shields.io/badge/-Stackoverflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white"> <img src="https://img.shields.io/badge/Spotify-1ED760?style=for-the-badge&logo=spotify&logoColor=white">
+### Architecture & State Management
 
+![BLoC](https://img.shields.io/badge/BLoC-13B9FD?style=for-the-badge&logo=flutter&logoColor=white)
+![Provider](https://img.shields.io/badge/Provider-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![GetX](https://img.shields.io/badge/GetX-8A2BE2?style=for-the-badge)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-333333?style=for-the-badge)
+![MVVM](https://img.shields.io/badge/MVVM-444444?style=for-the-badge)
 
-## ✨ Projects ✨
+### Backend, Database & APIs
 
-<b> Some of the projects I have made </b> <br>
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
+![Dio](https://img.shields.io/badge/Dio-0175C2?style=for-the-badge)
+![Hive](https://img.shields.io/badge/Hive-FFB300?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=for-the-badge)
 
-<a href="https://github.com/adityaKrishan651/Student-Kit">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=adityaKrishan651&repo=Student-Kit&theme=tokyonight" />
-</a>
-<a href="https://github.com/adityaKrishan651/Account-Storage/blob/master/README.md">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=adityaKrishan651&repo=Account-Storage&theme=tokyonight" />
-</a><br><br>
+### DevOps & Development Tools
 
-<a href="https://github.com/adityaKrishan651/AttendanceProj/">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=adityaKrishan651&repo=AttendanceProj&theme=tokyonight" />
-</a>
-<a href="https://github.com/adityaKrishan651/GuessTheNumber">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=adityaKrishan651&repo=GuessTheNumber&theme=tokyonight" />
-</a><br><br>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Fastlane](https://img.shields.io/badge/Fastlane-00F200?style=for-the-badge&logo=fastlane&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-<a href="https://github.com/adityaKrishan651/CourseGoals">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=adityaKrishan651&repo=CourseGoals&theme=tokyonight" />
-</a>
-<a href="https://github.com/adityaKrishan651/TicTacToe">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=adityaKrishan651&repo=TicTacToe&theme=tokyonight" />
-</a><br><br> 
+### AI-Assisted Development
 
-## 🤝 Contact Me
+Exploring AI-powered software engineering workflows using modern coding assistants to accelerate development, understand complex codebases, generate tests, debug issues, and improve code quality.
 
-&#x2709; &rarr; adityakrishan@proton.me
+---
 
-<a href="https://twitter.com/AdityaKrishan9">
-  <img src="https://img.shields.io/badge/@AdityaKrishan9-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white">
-</a>
+## 🚀 Featured Projects
 
-<a href="https://www.instagram.com/hehe.adxtya/">
-  <img src="https://img.shields.io/badge/@hehe.adxtya-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white">
-</a>
+Here are some of the production applications and projects I've contributed to:
 
-<!-- <a href="https://www.youtube.com/channel/UCzhukYx1lfRYIQJgxQI4aPQ">
-  <img src="https://img.shields.io/badge/Advik_Gupta-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white">
-</a> -->
+### 📱 Production Applications
 
-<a href="https://dev.to/adityakrishan651">
-  <img src="https://img.shields.io/badge/adityaKrishan651-%230077B5.svg?style=for-the-badge&logo=devdotto&logoColor=white">
-</a>
+| Project | Description |
+|---|---|
+| **AstroChats** | Real-time chat application with 100K+ downloads, Socket.IO, Firebase notifications, payment integration, and Google Maps. |
+| **OPDSure** | OPD booking and insurance-related workflows with payment integrations and local data management. |
+| **Mitra Kapas** | Cotton marketplace application supporting digital business workflows. |
+| **Breath Heart** | Mobile application focused on health and wellness experiences. |
 
-<a href="https://t.me/adityakrishan16">
-  <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white">
-</a>
+### 💡 What I Focus On
 
-<!-- <a href="https://www.freelancer.com/u/advikguptadev?">
-  <img src="https://img.shields.io/badge/Freelancer-29B2FE?style=for-the-badge&logo=Freelancer&logoColor=white">
-</a> -->
+- Building scalable and maintainable Flutter applications.
+- Implementing Clean Architecture and SOLID principles.
+- Managing complex application state with BLoC/Cubit.
+- Integrating REST APIs, WebSockets, and Firebase services.
+- Optimizing application performance and user experience.
+- Automating mobile build and release workflows.
+- Writing reusable, testable, and production-ready code.
 
-<!-- <a href="https://www.upwork.com/freelancers/~018e90dfc6549c5f59">
-  <img src="https://img.shields.io/badge/UpWork-6FDA44?style=for-the-badge&logo=Upwork&logoColor=white">
-</a> -->
+---
 
-## 📈 Stats
+## 📊 GitHub Statistics
 
-<a><img align="center" src="https://github-readme-stats.vercel.app/api?username=amanyadav780&theme=tokyonight&layout=compact&card_width=250px" /></a>
-<a><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanyadav780&theme=tokyonight&layout=compact&card_width=250px" /></a><br>
-<div><a><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=amanyadav780&theme=tokyonight" /></a></div>
+![Aman's GitHub Stats](https://github-readme-stats.vercel.app/api?username=amanyadav780&show_icons=true&theme=tokyonight&hide_border=true)
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amanyadav780&layout=compact&theme=tokyonight&hide_border=true)
 
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=amanyadav780&theme=tokyonight&hide_border=true)
 
+---
+
+## 🤝 Let's Connect
+
+I'm always open to connecting with developers, engineers, recruiters, and people building interesting products.
+
+- 💼 LinkedIn: [Aman Yadav](https://www.linkedin.com/in/aman-yadav-5a78711a1/)
+- 💻 GitHub: [amanyadav780](https://github.com/amanyadav780)
+- 📧 Email: aman.connect.in@gmail.com
+
+**Let's build something meaningful!** 🚀
