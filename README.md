@@ -2,7 +2,7 @@
 
 ### Senior Flutter Developer | Mobile Application Engineer | Android & iOS
 
-I'm a Flutter Developer based in Gurugram, India, with 3.5+ years of experience building scalable, high-performance mobile applications for Android and iOS.
+I'm a Flutter Developer based in Gurugram, India, with 3+ years of experience building scalable, high-performance mobile applications for Android and iOS.
 
 I specialize in **Flutter, Dart, BLoC, Clean Architecture, Firebase, REST APIs, and CI/CD**. I enjoy turning complex business requirements into reliable, user-friendly mobile experiences.
 
